@@ -38,4 +38,6 @@ plugins:
             EXTRACT_STRUCT: NO
             EXTRACT_PRIVATE: NO
             EXTRACT_STATIC: YES
+            JAVADOC_AUTOBRIEF: NO
+            MULTILINE_CPP_IS_BRIEF: YES
 
